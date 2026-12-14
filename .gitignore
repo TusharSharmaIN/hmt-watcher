@@ -1,0 +1,10 @@
+# Secrets and machine-specific data: never commit these
+.env
+state.json
+state.tmp
+logs/
+debug/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
